@@ -1,0 +1,6 @@
+PATCH http://localhost:8081/api/customers/1
+Content-Type: application/json
+
+{
+    "fullName": "John Partially Updated"
+}
